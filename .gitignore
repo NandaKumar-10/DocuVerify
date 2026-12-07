@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Environment
+
+# Runtime / generated
+temp_uploads/
+chroma_db/
+
+# Docker
+*.dockerignore
+config.bat
+node_modules
